@@ -8,7 +8,7 @@ It is the code for a research internship by Mehdi Frahi at LISV, UVSQ Paris-Sacl
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/topology-module-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/topology-module-ligh.svg">
     <img src="assets/topology-module-light.svg" width="820" alt="Model diagram, read top to bottom. Entity embeddings are averaged into triangles, triangles into tetrahedra, and tetrahedra back into entities. The result is fused with the base embeddings and scored.">
   </picture>
 </p>
