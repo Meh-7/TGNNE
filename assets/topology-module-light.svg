@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1078" role="img" aria-label="Topology module read top to bottom: entity embeddings are averaged into triangles, triangles into tetrahedra, tetrahedra back to entities, then fused with the base embeddings and scored" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="mink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 1L9 5L0 9z" fill="#10131a"/></marker><marker id="mc0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 1L9 5L0 9z" fill="#0b4f8a"/></marker><marker id="mc2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 1L9 5L0 9z" fill="#a86400"/></marker><marker id="mc3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 1L9 5L0 9z" fill="#b3122a"/></marker><marker id="Mc2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 1L9 5L0 9z" fill="#a86400"/></marker><marker id="Mc3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 1L9 5L0 9z" fill="#b3122a"/></marker><marker id="mmut" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 1L9 5L0 9z" fill="#565d6b"/></marker></defs>
+<rect width="960" height="1078" fill="#ffffff"/>
+<rect x="20" y="10" width="920" height="66" rx="6" fill="#f0f1f4"/>
+<text x="36" y="34" font-size="16" fill="#10131a" font-weight="700" text-anchor="start">data_topology.py: built once, before training</text>
+<text x="36" y="60" font-size="15" fill="#10131a" font-weight="400" text-anchor="start">training triples</text>
+<line x1="151.0" y1="55.0" x2="180.0" y2="55.0" stroke="#565d6b" stroke-width="1.5" opacity="1" marker-end="url(#mmut)"/>
+<text x="188" y="60" font-size="15" fill="#10131a" font-weight="400" text-anchor="start">undirected entity graph</text>
+<line x1="363.0" y1="55.0" x2="392.0" y2="55.0" stroke="#565d6b" stroke-width="1.5" opacity="1" marker-end="url(#mmut)"/>
+<text x="400" y="60" font-size="15" fill="#10131a" font-weight="400" text-anchor="start">3- and 4-cliques (igraph)</text>
+<line x1="581.0" y1="55.0" x2="610.0" y2="55.0" stroke="#565d6b" stroke-width="1.5" opacity="1" marker-end="url(#mmut)"/>
+<text x="618" y="60" font-size="15" fill="#10131a" font-weight="400" text-anchor="start">simplex tree (GUDHI)</text>
+<line x1="777.0" y1="55.0" x2="804.0" y2="55.0" stroke="#565d6b" stroke-width="1.5" opacity="1" marker-end="url(#mmut)"/>
+<text x="812" y="60" font-size="15" fill="#10131a" font-weight="400" text-anchor="start">incidence pairs</text>
+<polygon points="380.0,104.0 760.0,104.0 680.0,216.0 300.0,216.0" fill="#eaf2f9" stroke="#0b4f8a" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="64" y="154" font-size="20" fill="#0b4f8a" font-weight="700" text-anchor="start">Entities</text>
+<text x="64" y="180" font-size="17" fill="#10131a" font-weight="400" text-anchor="start"><tspan font-style="italic">E</tspan> : <tspan font-style="italic">N</tspan> × <tspan font-style="italic">d</tspan><tspan dy="4" font-size="72%">e</tspan></text>
+<polygon points="380.0,318.0 760.0,318.0 680.0,430.0 300.0,430.0" fill="#fcf3e3" stroke="#a86400" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="64" y="368" font-size="20" fill="#a86400" font-weight="700" text-anchor="start">Triangles</text>
+<text x="64" y="394" font-size="17" fill="#10131a" font-weight="400" text-anchor="start"><tspan font-style="italic">H</tspan><tspan dy="4" font-size="72%">tri</tspan><tspan dy="-4"> : |</tspan><tspan font-style="italic">C</tspan><tspan dy="4" font-size="72%">2</tspan><tspan dy="-4">| × 128</tspan></text>
+<polygon points="380.0,532.0 760.0,532.0 680.0,644.0 300.0,644.0" fill="#fcecee" stroke="#b3122a" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="64" y="582" font-size="20" fill="#b3122a" font-weight="700" text-anchor="start">Tetrahedra</text>
+<text x="64" y="608" font-size="17" fill="#10131a" font-weight="400" text-anchor="start"><tspan font-style="italic">H</tspan><tspan dy="4" font-size="72%">tet</tspan><tspan dy="-4"> : |</tspan><tspan font-style="italic">C</tspan><tspan dy="4" font-size="72%">3</tspan><tspan dy="-4">| × 128</tspan></text>
+<polygon points="380.0,746.0 760.0,746.0 680.0,858.0 300.0,858.0" fill="#eaf2f9" stroke="#0b4f8a" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="64" y="796" font-size="20" fill="#0b4f8a" font-weight="700" text-anchor="start">Entities, enriched</text>
+<text x="64" y="822" font-size="17" fill="#10131a" font-weight="400" text-anchor="start"><tspan font-style="italic">V</tspan><tspan dy="4" font-size="72%">topo</tspan><tspan dy="-4"> : </tspan><tspan font-style="italic">N</tspan> × <tspan font-style="italic">d</tspan><tspan dy="4" font-size="72%">e</tspan></text>
+<line x1="36.0" y1="76.0" x2="36.0" y2="695.0" stroke="#565d6b" stroke-width="1.5" opacity="1" stroke-dasharray="4 3"/>
+<line x1="36.0" y1="267.0" x2="58.0" y2="267.0" stroke="#565d6b" stroke-width="1.5" opacity="1" marker-end="url(#mmut)"/>
+<line x1="72.0" y1="235.0" x2="72.0" y2="301.0" stroke="#a86400" stroke-width="2.6" opacity="1" marker-end="url(#Mc2)"/>
+<text x="90" y="250" font-size="16" fill="#10131a" font-weight="600" text-anchor="start">EntityToTriangleGNN</text>
+<text x="90" y="272" font-size="16" fill="#10131a" font-weight="400" text-anchor="start">mean over 3 vertices</text>
+<text x="90" y="294" font-size="16" fill="#10131a" font-weight="400" text-anchor="start">MLP <tspan font-style="italic">d</tspan><tspan dy="4" font-size="72%">e</tspan><tspan dy="-4"> → 128 → 128</tspan></text>
+<line x1="36.0" y1="481.0" x2="58.0" y2="481.0" stroke="#565d6b" stroke-width="1.5" opacity="1" marker-end="url(#mmut)"/>
+<line x1="72.0" y1="449.0" x2="72.0" y2="515.0" stroke="#b3122a" stroke-width="2.6" opacity="1" marker-end="url(#Mc3)"/>
+<text x="90" y="464" font-size="16" fill="#10131a" font-weight="600" text-anchor="start">TriangleToTetraGNN</text>
+<text x="90" y="486" font-size="16" fill="#10131a" font-weight="400" text-anchor="start">mean over 4 faces</text>
+<text x="90" y="508" font-size="16" fill="#10131a" font-weight="400" text-anchor="start">MLP 128 → 128 → 128</text>
+<line x1="36.0" y1="695.0" x2="58.0" y2="695.0" stroke="#565d6b" stroke-width="1.5" opacity="1" marker-end="url(#mmut)"/>
+<line x1="72.0" y1="663.0" x2="72.0" y2="729.0" stroke="#b3122a" stroke-width="2.6" opacity="1" marker-end="url(#Mc3)"/>
+<text x="90" y="678" font-size="16" fill="#10131a" font-weight="600" text-anchor="start">TopologyEncoder, last step</text>
+<text x="90" y="700" font-size="16" fill="#10131a" font-weight="400" text-anchor="start">linear 128 → <tspan font-style="italic">d</tspan><tspan dy="4" font-size="72%">e</tspan><tspan dy="-4">, then mean</tspan></text>
+<text x="90" y="722" font-size="16" fill="#10131a" font-weight="400" text-anchor="start">over tetrahedra, LayerNorm</text>
+<text x="44" y="250" font-size="14" fill="#10131a" font-weight="400" text-anchor="start"></text>
+<line x1="365.2" y1="156.6" x2="451.6" y2="120.8" stroke="#0b4f8a" stroke-width="1.6" opacity="0.75"/>
+<line x1="365.2" y1="156.6" x2="426.0" y2="199.2" stroke="#0b4f8a" stroke-width="1.6" opacity="0.75"/>
+<line x1="365.2" y1="156.6" x2="532.4" y2="156.6" stroke="#0b4f8a" stroke-width="1.6" opacity="0.75"/>
+<line x1="451.6" y1="120.8" x2="426.0" y2="199.2" stroke="#0b4f8a" stroke-width="1.6" opacity="0.75"/>
+<line x1="451.6" y1="120.8" x2="532.4" y2="156.6" stroke="#0b4f8a" stroke-width="1.6" opacity="0.75"/>
+<line x1="426.0" y1="199.2" x2="532.4" y2="156.6" stroke="#0b4f8a" stroke-width="1.6" opacity="0.75"/>
+<line x1="532.4" y1="156.6" x2="634.0" y2="120.8" stroke="#0b4f8a" stroke-width="1.6" opacity="0.75"/>
+<line x1="532.4" y1="156.6" x2="678.0" y2="165.6" stroke="#0b4f8a" stroke-width="1.6" opacity="0.75"/>
+<line x1="634.0" y1="120.8" x2="678.0" y2="165.6" stroke="#0b4f8a" stroke-width="1.6" opacity="0.75"/>
+<line x1="678.0" y1="165.6" x2="570.4" y2="199.2" stroke="#0b4f8a" stroke-width="1.6" opacity="0.75"/>
+<path d="M365.2 168.6C365.2 253.7 391.7 253.7 391.7 338.8" fill="none" stroke="#a86400" stroke-width="1.4" opacity="0.7" marker-end="url(#mc2)"/>
+<path d="M451.6 132.8C451.6 235.8 391.7 235.8 391.7 338.8" fill="none" stroke="#a86400" stroke-width="1.4" opacity="0.7" marker-end="url(#mc2)"/>
+<path d="M426.0 211.2C426.0 275.0 391.7 275.0 391.7 338.8" fill="none" stroke="#a86400" stroke-width="1.4" opacity="0.7" marker-end="url(#mc2)"/>
+<path d="M365.2 168.6C365.2 253.7 463.9 253.7 463.9 338.8" fill="none" stroke="#a86400" stroke-width="1.4" opacity="0.7" marker-end="url(#mc2)"/>
+<path d="M426.0 211.2C426.0 275.0 463.9 275.0 463.9 338.8" fill="none" stroke="#a86400" stroke-width="1.4" opacity="0.7" marker-end="url(#mc2)"/>
+<path d="M532.4 168.6C532.4 253.7 463.9 253.7 463.9 338.8" fill="none" stroke="#a86400" stroke-width="1.4" opacity="0.7" marker-end="url(#mc2)"/>
+<path d="M365.2 168.6C365.2 253.7 536.1 253.7 536.1 338.8" fill="none" stroke="#a86400" stroke-width="1.4" opacity="0.7" marker-end="url(#mc2)"/>
+<path d="M451.6 132.8C451.6 235.8 536.1 235.8 536.1 338.8" fill="none" stroke="#a86400" stroke-width="1.4" opacity="0.7" marker-end="url(#mc2)"/>
+<path d="M532.4 168.6C532.4 253.7 536.1 253.7 536.1 338.8" fill="none" stroke="#a86400" stroke-width="1.4" opacity="0.7" marker-end="url(#mc2)"/>
+<path d="M451.6 132.8C451.6 235.8 608.3 235.8 608.3 338.8" fill="none" stroke="#a86400" stroke-width="1.4" opacity="0.7" marker-end="url(#mc2)"/>
+<path d="M426.0 211.2C426.0 275.0 608.3 275.0 608.3 338.8" fill="none" stroke="#a86400" stroke-width="1.4" opacity="0.7" marker-end="url(#mc2)"/>
+<path d="M532.4 168.6C532.4 253.7 608.3 253.7 608.3 338.8" fill="none" stroke="#a86400" stroke-width="1.4" opacity="0.7" marker-end="url(#mc2)"/>
+<path d="M532.4 168.6C532.4 253.7 684.3 253.7 684.3 338.8" fill="none" stroke="#a86400" stroke-width="1.4" opacity="0.5" marker-end="url(#mc2)"/>
+<path d="M634.0 132.8C634.0 235.8 684.3 235.8 684.3 338.8" fill="none" stroke="#a86400" stroke-width="1.4" opacity="0.5" marker-end="url(#mc2)"/>
+<path d="M678.0 177.6C678.0 258.2 684.3 258.2 684.3 338.8" fill="none" stroke="#a86400" stroke-width="1.4" opacity="0.5" marker-end="url(#mc2)"/>
+<path d="M391.7 410.8C391.7 473.4 492.0 473.4 492.0 536.0" fill="none" stroke="#b3122a" stroke-width="1.6" opacity="0.8" marker-end="url(#mc3)"/>
+<path d="M463.9 410.8C463.9 473.4 492.0 473.4 492.0 536.0" fill="none" stroke="#b3122a" stroke-width="1.6" opacity="0.8" marker-end="url(#mc3)"/>
+<path d="M536.1 410.8C536.1 473.4 492.0 473.4 492.0 536.0" fill="none" stroke="#b3122a" stroke-width="1.6" opacity="0.8" marker-end="url(#mc3)"/>
+<path d="M608.3 410.8C608.3 473.4 492.0 473.4 492.0 536.0" fill="none" stroke="#b3122a" stroke-width="1.6" opacity="0.8" marker-end="url(#mc3)"/>
+<path d="M492.0 638.0C492.0 711.8 365.2 711.8 365.2 785.6" fill="none" stroke="#b3122a" stroke-width="1.6" opacity="0.85" marker-end="url(#mc3)"/>
+<path d="M492.0 638.0C492.0 693.9 451.6 693.9 451.6 749.8" fill="none" stroke="#b3122a" stroke-width="1.6" opacity="0.85" marker-end="url(#mc3)"/>
+<path d="M492.0 638.0C492.0 733.1 426.0 733.1 426.0 828.2" fill="none" stroke="#b3122a" stroke-width="1.6" opacity="0.85" marker-end="url(#mc3)"/>
+<path d="M492.0 638.0C492.0 711.8 532.4 711.8 532.4 785.6" fill="none" stroke="#b3122a" stroke-width="1.6" opacity="0.85" marker-end="url(#mc3)"/>
+<circle cx="365.2" cy="156.6" r="12" fill="#0b4f8a" stroke="#0b4f8a" stroke-width="1.6"/>
+<text x="365.2" y="161.6" font-size="15" font-style="italic" text-anchor="middle" fill="#ffffff">a</text>
+<circle cx="451.6" cy="120.8" r="12" fill="#0b4f8a" stroke="#0b4f8a" stroke-width="1.6"/>
+<text x="451.6" y="125.8" font-size="15" font-style="italic" text-anchor="middle" fill="#ffffff">b</text>
+<circle cx="426.0" cy="199.2" r="12" fill="#0b4f8a" stroke="#0b4f8a" stroke-width="1.6"/>
+<text x="426.0" y="204.2" font-size="15" font-style="italic" text-anchor="middle" fill="#ffffff">c</text>
+<circle cx="532.4" cy="156.6" r="12" fill="#0b4f8a" stroke="#0b4f8a" stroke-width="1.6"/>
+<text x="532.4" y="161.6" font-size="15" font-style="italic" text-anchor="middle" fill="#ffffff">d</text>
+<circle cx="634.0" cy="120.8" r="12" fill="#0b4f8a" stroke="#0b4f8a" stroke-width="1.6"/>
+<text x="634.0" y="125.8" font-size="15" font-style="italic" text-anchor="middle" fill="#ffffff">e</text>
+<circle cx="678.0" cy="165.6" r="12" fill="#0b4f8a" stroke="#0b4f8a" stroke-width="1.6"/>
+<text x="678.0" y="170.6" font-size="15" font-style="italic" text-anchor="middle" fill="#ffffff">f</text>
+<circle cx="570.4" cy="199.2" r="12" fill="#0b4f8a" stroke="#0b4f8a" stroke-width="1.6"/>
+<text x="570.4" y="204.2" font-size="15" font-style="italic" text-anchor="middle" fill="#ffffff">g</text>
+<circle cx="365.2" cy="798.6" r="12" fill="#0b4f8a" stroke="#0b4f8a" stroke-width="1.6"/>
+<text x="365.2" y="803.6" font-size="15" font-style="italic" text-anchor="middle" fill="#ffffff">a</text>
+<circle cx="451.6" cy="762.8" r="12" fill="#0b4f8a" stroke="#0b4f8a" stroke-width="1.6"/>
+<text x="451.6" y="767.8" font-size="15" font-style="italic" text-anchor="middle" fill="#ffffff">b</text>
+<circle cx="426.0" cy="841.2" r="12" fill="#0b4f8a" stroke="#0b4f8a" stroke-width="1.6"/>
+<text x="426.0" y="846.2" font-size="15" font-style="italic" text-anchor="middle" fill="#ffffff">c</text>
+<circle cx="532.4" cy="798.6" r="12" fill="#0b4f8a" stroke="#0b4f8a" stroke-width="1.6"/>
+<text x="532.4" y="803.6" font-size="15" font-style="italic" text-anchor="middle" fill="#ffffff">d</text>
+<circle cx="634.0" cy="762.8" r="12" fill="#ffffff" stroke="#0b4f8a" stroke-width="1.6" stroke-dasharray="3 2.5"/>
+<text x="634.0" y="767.8" font-size="15" font-style="italic" text-anchor="middle" fill="#0b4f8a">e</text>
+<circle cx="678.0" cy="807.6" r="12" fill="#ffffff" stroke="#0b4f8a" stroke-width="1.6" stroke-dasharray="3 2.5"/>
+<text x="678.0" y="812.6" font-size="15" font-style="italic" text-anchor="middle" fill="#0b4f8a">f</text>
+<circle cx="570.4" cy="841.2" r="12" fill="#ffffff" stroke="#0b4f8a" stroke-width="1.6" stroke-dasharray="3 2.5"/>
+<text x="570.4" y="846.2" font-size="15" font-style="italic" text-anchor="middle" fill="#0b4f8a">g</text>
+<line x1="364.1" y1="361.6" x2="392.6" y2="349.2" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<line x1="364.1" y1="361.6" x2="384.2" y2="376.4" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<line x1="364.1" y1="361.6" x2="419.3" y2="361.6" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<line x1="392.6" y1="349.2" x2="384.2" y2="376.4" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<line x1="392.6" y1="349.2" x2="419.3" y2="361.6" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<line x1="384.2" y1="376.4" x2="419.3" y2="361.6" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<polygon points="364.1,361.6 392.6,349.2 384.2,376.4" fill="#a86400" stroke="#a86400" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="364.1" cy="361.6" r="2.6" fill="#a86400"/>
+<circle cx="392.6" cy="349.2" r="2.6" fill="#a86400"/>
+<circle cx="384.2" cy="376.4" r="2.6" fill="#a86400"/>
+<circle cx="419.3" cy="361.6" r="2.6" fill="#a86400" opacity=".5"/>
+<text x="391.7" y="403.8" font-size="16" fill="#10131a" font-weight="400" text-anchor="middle"><tspan font-style="italic">abc</tspan></text>
+<line x1="436.3" y1="361.6" x2="464.8" y2="349.2" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<line x1="436.3" y1="361.6" x2="456.4" y2="376.4" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<line x1="436.3" y1="361.6" x2="491.5" y2="361.6" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<line x1="464.8" y1="349.2" x2="456.4" y2="376.4" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<line x1="464.8" y1="349.2" x2="491.5" y2="361.6" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<line x1="456.4" y1="376.4" x2="491.5" y2="361.6" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<polygon points="436.3,361.6 456.4,376.4 491.5,361.6" fill="#a86400" stroke="#a86400" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="436.3" cy="361.6" r="2.6" fill="#a86400"/>
+<circle cx="464.8" cy="349.2" r="2.6" fill="#a86400" opacity=".5"/>
+<circle cx="456.4" cy="376.4" r="2.6" fill="#a86400"/>
+<circle cx="491.5" cy="361.6" r="2.6" fill="#a86400"/>
+<text x="463.9" y="403.8" font-size="16" fill="#10131a" font-weight="400" text-anchor="middle"><tspan font-style="italic">acd</tspan></text>
+<line x1="508.5" y1="361.6" x2="537.0" y2="349.2" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<line x1="508.5" y1="361.6" x2="528.6" y2="376.4" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<line x1="508.5" y1="361.6" x2="563.7" y2="361.6" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<line x1="537.0" y1="349.2" x2="528.6" y2="376.4" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<line x1="537.0" y1="349.2" x2="563.7" y2="361.6" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<line x1="528.6" y1="376.4" x2="563.7" y2="361.6" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<polygon points="508.5,361.6 537.0,349.2 563.7,361.6" fill="#a86400" stroke="#a86400" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="508.5" cy="361.6" r="2.6" fill="#a86400"/>
+<circle cx="537.0" cy="349.2" r="2.6" fill="#a86400"/>
+<circle cx="528.6" cy="376.4" r="2.6" fill="#a86400" opacity=".5"/>
+<circle cx="563.7" cy="361.6" r="2.6" fill="#a86400"/>
+<text x="536.1" y="403.8" font-size="16" fill="#10131a" font-weight="400" text-anchor="middle"><tspan font-style="italic">abd</tspan></text>
+<line x1="580.7" y1="361.6" x2="609.2" y2="349.2" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<line x1="580.7" y1="361.6" x2="600.8" y2="376.4" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<line x1="580.7" y1="361.6" x2="635.9" y2="361.6" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<line x1="609.2" y1="349.2" x2="600.8" y2="376.4" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<line x1="609.2" y1="349.2" x2="635.9" y2="361.6" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<line x1="600.8" y1="376.4" x2="635.9" y2="361.6" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<polygon points="609.2,349.2 600.8,376.4 635.9,361.6" fill="#a86400" stroke="#a86400" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="580.7" cy="361.6" r="2.6" fill="#a86400" opacity=".5"/>
+<circle cx="609.2" cy="349.2" r="2.6" fill="#a86400"/>
+<circle cx="600.8" cy="376.4" r="2.6" fill="#a86400"/>
+<circle cx="635.9" cy="361.6" r="2.6" fill="#a86400"/>
+<text x="608.3" y="403.8" font-size="16" fill="#10131a" font-weight="400" text-anchor="middle"><tspan font-style="italic">bcd</tspan></text>
+<line x1="656.6" y1="368.2" x2="695.2" y2="353.9" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<line x1="656.6" y1="368.2" x2="712.0" y2="371.7" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<line x1="695.2" y1="353.9" x2="712.0" y2="371.7" stroke="#a86400" stroke-width="1" opacity="0.4"/>
+<polygon points="656.6,368.2 695.2,353.9 712.0,371.7" fill="#ffffff" stroke="#a86400" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
+<text x="684.3" y="403.8" font-size="16" fill="#10131a" font-weight="400" text-anchor="middle"><tspan font-style="italic">def</tspan></text>
+<polygon points="415.1,584.8 494.6,550.1 568.9,584.8 471.0,625.9" fill="#b3122a" opacity=".28"/><polygon points="415.1,584.8 471.0,625.9 568.9,584.8" fill="#b3122a" opacity=".5"/>
+<line x1="415.1" y1="584.8" x2="494.6" y2="550.1" stroke="#b3122a" stroke-width="2" opacity="1"/>
+<line x1="415.1" y1="584.8" x2="471.0" y2="625.9" stroke="#b3122a" stroke-width="2" opacity="1"/>
+<line x1="415.1" y1="584.8" x2="568.9" y2="584.8" stroke="#b3122a" stroke-width="2" opacity="1"/>
+<line x1="494.6" y1="550.1" x2="568.9" y2="584.8" stroke="#b3122a" stroke-width="2" opacity="1"/>
+<line x1="471.0" y1="625.9" x2="568.9" y2="584.8" stroke="#b3122a" stroke-width="2" opacity="1"/>
+<line x1="494.6" y1="550.1" x2="471.0" y2="625.9" stroke="#b3122a" stroke-width="1.6" opacity="0.9" stroke-dasharray="4 3"/>
+<circle cx="415.1" cy="584.8" r="11" fill="#b3122a"/><text x="415.1" y="589.6" font-size="14.5" font-style="italic" text-anchor="middle" fill="#ffffff">a</text>
+<circle cx="494.6" cy="550.1" r="11" fill="#b3122a"/><text x="494.6" y="554.9" font-size="14.5" font-style="italic" text-anchor="middle" fill="#ffffff">b</text>
+<circle cx="471.0" cy="625.9" r="11" fill="#b3122a"/><text x="471.0" y="630.7" font-size="14.5" font-style="italic" text-anchor="middle" fill="#ffffff">c</text>
+<circle cx="568.9" cy="584.8" r="11" fill="#b3122a"/><text x="568.9" y="589.6" font-size="14.5" font-style="italic" text-anchor="middle" fill="#ffffff">d</text>
+<line x1="530.0" y1="860.0" x2="530.0" y2="894.0" stroke="#0b4f8a" stroke-width="2.4" opacity="1" marker-end="url(#mc0)"/>
+<text x="542.0" y="883" font-size="17" fill="#10131a" font-weight="600" text-anchor="start"><tspan font-style="italic">w</tspan><tspan dy="4" font-size="72%">2</tspan></text>
+<path d="M722.0 160.0H794Q806 160.0 806 172.0V910Q806 922 794 922H713.0" fill="none" stroke="#0b4f8a" stroke-width="2.4" marker-end="url(#mc0)"/>
+<text x="744.0" y="911" font-size="17" fill="#10131a" font-weight="600" text-anchor="start"><tspan font-style="italic">w</tspan><tspan dy="4" font-size="72%">1</tspan></text>
+<text x="820" y="358.0" font-size="16" fill="#10131a" font-weight="600" text-anchor="start">Skip connection:</text>
+<text x="820" y="380.0" font-size="16" fill="#10131a" font-weight="400" text-anchor="start">base</text>
+<text x="820" y="402.0" font-size="16" fill="#10131a" font-weight="400" text-anchor="start">embeddings <tspan font-style="italic">E</tspan></text>
+<rect x="350.0" y="897" width="360" height="50" rx="6" fill="#eaf2f9" stroke="#0b4f8a" stroke-width="1.6"/>
+<text x="530.0" y="928" font-size="19" fill="#10131a" font-weight="600" text-anchor="middle"><tspan font-style="italic">V</tspan> = <tspan font-style="italic">w</tspan><tspan dy="4" font-size="72%">1</tspan><tspan dy="-4"> </tspan><tspan font-style="italic">E</tspan> + <tspan font-style="italic">w</tspan><tspan dy="4" font-size="72%">2</tspan><tspan dy="-4"> </tspan><tspan font-style="italic">V</tspan><tspan dy="4" font-size="72%">topo</tspan></text>
+<rect x="350.0" y="979" width="360" height="50" rx="6" fill="#10131a" stroke="#10131a" stroke-width="1.6"/>
+<text x="530.0" y="1010" font-size="19" fill="#ffffff" font-weight="600" text-anchor="middle"><tspan font-style="italic">s</tspan>(<tspan font-style="italic">h</tspan>, <tspan font-style="italic">r</tspan>, <tspan font-style="italic">t</tspan>) = <tspan font-style="italic">f</tspan>(<tspan font-style="italic">V</tspan>[<tspan font-style="italic">h</tspan>], <tspan font-style="italic">R</tspan>[<tspan font-style="italic">r</tspan>], <tspan font-style="italic">V</tspan>[<tspan font-style="italic">t</tspan>])</text>
+<line x1="530.0" y1="947.0" x2="530.0" y2="976.0" stroke="#10131a" stroke-width="2.4" opacity="1" marker-end="url(#mink)"/>
+<text x="64" y="919" font-size="20" fill="#10131a" font-weight="700" text-anchor="start">Fusion</text>
+<text x="64" y="942" font-size="16" fill="#10131a" font-weight="400" text-anchor="start">equal, learned, custom, topo only</text>
+<text x="64" y="1001" font-size="20" fill="#10131a" font-weight="700" text-anchor="start">Scoring</text>
+<text x="726.0" y="1000" font-size="16" fill="#10131a" font-weight="400" text-anchor="start"><tspan font-style="italic">f</tspan> : TransE, RotatE</text>
+<text x="726.0" y="1022" font-size="16" fill="#10131a" font-weight="400" text-anchor="start">or DistMult</text>
+<text x="64" y="1024" font-size="16" fill="#10131a" font-weight="400" text-anchor="start">Relation embeddings <tspan font-style="italic">R</tspan></text>
+<line x1="248.0" y1="1018.0" x2="347.0" y2="1018.0" stroke="#10131a" stroke-width="2.4" opacity="1" marker-end="url(#mink)"/>
+<circle cx="74" cy="1058" r="10" fill="#ffffff" stroke="#0b4f8a" stroke-width="1.6" stroke-dasharray="3 2.5"/>
+<text x="94" y="1063" font-size="15.5" fill="#565d6b" font-weight="400" text-anchor="start">Dashed: outside every tetrahedron. <tspan font-style="italic">def</tspan> stops at its layer; <tspan font-style="italic">e</tspan>, <tspan font-style="italic">f</tspan>, <tspan font-style="italic">g</tspan> all get the same row, the LayerNorm bias.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4NTQzMzE1My01Y2I4LTQzNzMtOTFhMy0wM2Q2MjZhZDhhYWIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaBvXjzQcwhaxtj3mMOhDNAQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxYzZmMmExYy0yN2Q4LTRhYTMtYWExNy1lZDYxNWRmMDE3ZTdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoftEq6VvGIkoTZ0wVcfiqdAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggXbRBArV5Sz2zvelIP6Dal20Zi7mpckjsArdNNMGWq56kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaC0AO8UrYinFe3cBPAFctwMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICxtWU+Neq692m+H7kEsGzZoIubhSgoB/RQ4V+MMJBEmZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GWCiZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjg1NDMzMTUzLTVjYjgtNDM3My05MWEzLTAzZDYyNmFkOGFhYi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjFjODM4MmIyLWRiYzItNGYzMC05MWU1LWJjMTMwOWEyMzU0ZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBdtEECtXlLPbO96Ug/oNqXbRmLualySOwCt000wZarnqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggXQMTMvsVpqEqOYEskoYfCXMH6HdC6ofCZuKProj5KReiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggHik2BF2YHcl/lSLswdAS1vDaP+sFR5jbB77EuudCqA90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQD2RKNbD9K5cePGLYwe+g3M87hM6ZaXKLxYQ1G13mds4J5lMFjhF32M0zeKSmzRBcEf6mW0vJdWbCqO8/ipv2kY=</c2pa:manifest></metadata></svg>
