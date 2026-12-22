@@ -2,7 +2,7 @@
 
 Knowledge graph embedding models such as [TransE](https://proceedings.neurips.cc/paper/2013/hash/1cecc7a77928ca8133fa24680a88d2f9-Abstract.html) and [RotatE](https://arxiv.org/abs/1902.10197) learn from one triple at a time. This project asks what changes when the model also sees higher-order structure: groups of three or four entities that are all connected to each other.
 
-It is the code for a research internship by Mehdi Frahi at LISV, UVSQ Paris-Saclay (June to December 2025). The work is ongoing.
+It is the code for a research internship by Mehdi Frahi at LISV, UVSQ Paris-Saclay (June to December 2025).
 
 ## How it works
 
